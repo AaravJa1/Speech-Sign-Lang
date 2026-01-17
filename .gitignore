@@ -1,0 +1,9 @@
+videos/
+Pro_Data_NPY/
+*.npy
+venv/
+.venv/
+__pycache__/
+*.h5
+*.keras
+*.pt
